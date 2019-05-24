@@ -4,3 +4,5 @@ This wiki contains:
 - miscellaneous notes.
 
 Take a loot at the right sidebar.
+
+The Robocup@Home Rulebook is available [here as pdf](http://latex.aslushnikov.com/compile?git=git://github.com/RoboCupAtHome/RuleBook.git&target=Rulebook.tex) and [here as sources](https://github.com/RoboCupAtHome/RuleBook).
