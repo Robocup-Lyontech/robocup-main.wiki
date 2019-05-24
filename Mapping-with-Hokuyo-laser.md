@@ -52,9 +52,9 @@ Cette commande permet de mettre à jour la description des différents frames (n
 
 Le laser s'installe comme ceci 
 
-    TODO mettre image
+![](https://github.com/Robocup-Lyontech/robocup-main/wiki/Images/IMG_20180608_170800.jpg)
 
-Brancher le cable USB au PC hôte. Ouvrir un sixième terminal et lancer 
+Brancher le câble USB au PC hôte. Ouvrir un sixième terminal et lancer 
    
     sudo chmod 777 /dev/ttyACM0
 
@@ -66,21 +66,21 @@ Le nuage de points généré par le laser Hokuyo est disponible sous Rviz avec l
 
 La carte est visualisable sur RViz avec le topic /map. 
 
-# Piloter le pepper et generer la carte
+# Piloter le pepper et générer la carte
 
 Ouvrir un septième terminal et lancer 
 
     roslaunch pepper_teleop keyboard_teleop.launch
 
-Cela va permettre de téléoperer le pepper avec les touches clavier (i: avancer, j: tourner à gauche, l: tourner à droite, ...). 
+Cela va permettre de téléopérer le pepper avec les touches clavier (i: avancer, j: tourner à gauche, l: tourner à droite, ...). 
 
 Se balader dans l'environnement pour réaliser la carte.
 
-:warning: Il peut y avoir beaucoup de lattence, et les sécurités sont désactivées, donc il faut faire très attention aux obstacles lors du pilotage de celui-ci. 
+:warning: Il peut y avoir beaucoup de latence, et les sécurités sont désactivées, donc il faut faire très attention aux obstacles lors du pilotage de celui-ci. 
 
 # Sauvegarde de la carte 
 
-Un fois que la carte est complète, couper les noeuds de téléopération. La commande suivante permet de sauvegarder la carte sous ~/<current_ros_workspace>/filename.pgm et ~/<current_ros_workspace>/filename.yaml
+Un fois que la carte est complète, couper les nœuds de téléopération. La commande suivante permet de sauvegarder la carte sous ~/<current_ros_workspace>/filename.pgm et ~/<current_ros_workspace>/filename.yaml
 
    rosrun map_server map_saver -f filename
 
@@ -94,13 +94,13 @@ Pour charger la carte il suffit de lancer
 
 # Ajouts de points d'intérêts
 
-Avec une carte chargée et affichée sous RViz, il est possible d'enregistrer des points d'intérêt qui seront par la suite utilisés par la navigation du Pepper pour ses missions. Lancer le noeud suivant 
+Avec une carte chargée et affichée sous RViz, il est possible d'enregistrer des points d'intérêt qui seront par la suite utilisés par la navigation du Pepper pour ses missions. Lancer le nœud suivant 
 
     rosrun map_manager MapTools.py
 
-Sur Rviz ajouter des points avec le boutton en haut "2D Navgoal". Les points seront enregistrés sous ~/<current_ros_workspace>/data/world_mng/interest_points. Ils peuvents être modifiés à la main pour être renommés, ajouter l'angle de tête et autres...
+Sur Rviz ajouter des points avec le bouton en haut "2D Navgoal". Les points seront enregistrés sous ~/<current_ros_workspace>/data/world_mng/interest_points. Ils peuvent être modifiés à la main pour être renommés, ajouter l'angle de tête et autres...
 
-Il est possible de visualiser les points d'intérêts sous RViz sous forme de TF avec le noeud MapManager.py 
+Il est possible de visualiser les points d'intérêts sous RViz sous forme de TF avec le nœud MapManager.py 
 
     rosrun map_manager MapManager.py
     rosservice call /activate_InterestPointTF "isActivated: true"
