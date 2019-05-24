@@ -3,3 +3,4 @@ This wiki contains:
 - the setup instructions for the robot and software,
 - miscellaneous notes.
 
+Take a loot at the right sidebar.
