@@ -132,13 +132,13 @@ package **dialogue_hri_actions**
 
 ## getObjectInFrontRobot
 
-??? 
+Detecte des objets specifiés devant le robot. 
 
 ### Inputs 
 
 | Nom | Type | Description / Valeurs possibles  | 
 |---|---|---|
-| labels | string[] | ??? |
+| labels | string[] | Liste des objets à detecter |
 | timeout | float | Temps en seconde laissé pour réaliser l'action | 
 
 ### Outputs 
@@ -150,7 +150,7 @@ package **dialogue_hri_actions**
 
 ### Dependances
 
-package **object_management** |
+package **object_management** 
 
 ## detectMetaPeople
 
@@ -170,7 +170,8 @@ package **object_management** |
 | result | ??? | ??? |
 
 ### Dependances
-package **ros_people_mng_actions** |
+
+package **ros_people_mng_actions** 
 
 ## detectMetaPeopleFromImg
 
