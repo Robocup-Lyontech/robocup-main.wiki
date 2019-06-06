@@ -21,10 +21,10 @@ Envoi le robot à un point d'interet
 
 | Nom | Type | Description / Valeurs possibles  | 
 |---|---|---|
-| action | string | ??? |
-| mode | string | ??? |
-| itP | string | ??? |
-| timeout | float | ??? | 
+| action | string | Action à l'arrivée. Valeurs "NT", "NP" |
+| mode | string | Strategie de navigation. Valeurs "Simple","Retry","CleanAndRetry","CleanRetryReplay","CRRCloseToGoal"  |
+| itP | string | Nom du fichier de point d'interêt à atteindre  |
+| timeout | float | Temps en seconde laissé pour réaliser l'action | 
 
 ### Outputs 
 
@@ -44,11 +44,11 @@ Envoi le robot aux coordonnées specifiées x, y
 
 | Nom | Type | Description / Valeurs possibles  | 
 |---|---|---|
-| action | string | ??? |
-| mode | string | ??? | 
+| action | string | Action à l'arrivée. Valeurs "NT", "NP" |
+| mode | string | Strategie de navigation. Valeurs "Simple","Retry","CleanAndRetry","CleanRetryReplay","CRRCloseToGoal" | 
 | x | float | Coordonnée x du point à atteindre |
 | y | float | Coordonnée y du point à atteindre | 
-| timeout | float | ??? | 
+| timeout | float | Temps en seconde laissé pour réaliser l'action | 
 
 ### Outputs 
 
@@ -72,7 +72,7 @@ Conversion d'un texte en parole pour Pepper **/!\ Peut-être non-fonctionnel sui
 | txt | string | Texte à dire |
 | mode | string | ??? |
 | lang | string | Langue | 
-| timeout | float | ??? | 
+| timeout | float | Temps en seconde laissé pour réaliser l'action | 
 
 ### Outputs 
 
@@ -94,7 +94,7 @@ package **tts_hri**
 |---|---|---|
 | signal_to_emit | string | ??? |
 | signal_to_wait | string | ??? | 
-| timeout | float | ??? | 
+| timeout | float | Temps en seconde laissé pour réaliser l'action | 
 
 ### Outputs 
 
@@ -117,7 +117,7 @@ package **dialogue_hri_actions**
 |---|---|---|
 | memory_location | string |  ??? | 
 | json_payload | string | ??? | 
-| timeout | float | ??? | 
+| timeout | float | Temps en seconde laissé pour réaliser l'action | 
 
 ### Outputs 
 
@@ -139,7 +139,7 @@ package **dialogue_hri_actions**
 | Nom | Type | Description / Valeurs possibles  | 
 |---|---|---|
 | labels | string[] | ??? |
-| timeout | float | ??? | 
+| timeout | float | Temps en seconde laissé pour réaliser l'action | 
 
 ### Outputs 
 
@@ -160,7 +160,7 @@ package **object_management** |
 
 | Nom | Type | Description / Valeurs possibles  | 
 |---|---|---|
-| timeout | float | ??? | 
+| timeout | float | Temps en seconde laissé pour réaliser l'action | 
 
 ### Outputs 
 
@@ -181,7 +181,7 @@ package **ros_people_mng_actions** |
 | Nom | Type | Description / Valeurs possibles  | 
 |---|---|---|
 | img_path | string | ??? |
-| timeout | float | ??? | 
+| timeout | float | Temps en seconde laissé pour réaliser l'action | 
 
 ### Outputs 
 
@@ -200,38 +200,18 @@ librairie **opencv-2**
 
 Briques génériques pour la création de scénarios. Utilisation de topics ROS. 
 
-** /!\ Deprecated ***
+**/!\ Deprecated**
 
-| Nom | Input1 | Input2 | Input3 | Input4 | Input5 | Ouput1 | Output2 | 
-|---|---|---|---|---|---|---|---|
-| pubNavCmd |  |  |  |  |  |  | 
-| pubTtsCmd |  |  |  |  |  |  |  | 
-| pubTtsCmdAv |  |  |  |  |  |  |  | 
-| waitResult |  |  |  |  |  |  |  | 
-| waitResultTimeout |  |  |  |  |  |  |  | 
-| checkActionStatus |  |  |  |  |  |  |  | 
+## Fonctions 
 
+pubNavCmd 
 
+pubTtsCmd 
 
+pubTtsCmdAv 
 
+waitResult 
 
+waitResultTimeout 
 
-
-
-
-
-## 
-
-??? 
-
-### Inputs 
-
-| Nom | Type | Description / Valeurs possibles  | 
-|---|---|---|
-
-### Outputs 
-
-| Nom | Type | Description / Valeurs possibles  |
-|---|---|---|
-
-### Dependances
+checkActionStatus 
