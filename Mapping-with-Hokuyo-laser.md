@@ -105,5 +105,11 @@ Il est possible de visualiser les points d'intérêts sous RViz sous forme de TF
     rosrun map_manager MapManager.py
     rosservice call /activate_InterestPointTF "isActivated: true"
 
+# Tips
+```
+Laser has to be mounted planar! Z-coordinate has to be ...
+```
+
+Only move the robot, the message disappear.
  
    
