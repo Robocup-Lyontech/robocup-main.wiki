@@ -106,10 +106,38 @@ Il est possible de visualiser les points d'intérêts sous RViz sous forme de TF
     rosservice call /activate_InterestPointTF "isActivated: true"
 
 # Tips
+* Laser not planar
 ```
 Laser has to be mounted planar! Z-coordinate has to be ...
 ```
 
-Only move the robot, the message disappear.
+Only move the robot, the message disappears.
+
+
+* hokuyo permission denied
+```
+Exception thrown while opening Hokuyo.
+Failed to open port: /dev/ttyACM0. Permission denied (errno = 13)...
+```
+
+Set permission on /dev/ttyACM0
+
+```
+sudo chmod 777 /dev/ttyACM0
+```
+
+* If the hokuyo does not work due to bad frame Id:
+
+check pepper_gmapping_hokyuo.launch and especially the hokuyo frame id: 
+```
+<node name="hokuyo" pkg="hokuyo_node" type="hokuyo_node" respawn="false" output="screen">
+    <param name="calibrate_time" type="bool" value="false"/>
+    <param name="frameid" value="HokuyoLaser_frame"/>
+    <param name="port" type="string" value="/dev/ttyACM0"/>
+    <param name="intensity" type="bool" value="false"/>
+  </node>
+```
+
+
  
    
