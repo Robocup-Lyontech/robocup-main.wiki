@@ -33,7 +33,13 @@ Then you can simply execute the following commands:
 ```bash
 # Assuming that you are in the ~/pepper_ws/src directory:
 git clone --recursive https://github.com/Robocup-Lyontech/robocup-main.git
-cd .. catkin_make
+cd ..
+catkin_make --pkg openpose_ros_msgs
+catkin_make --pkg darknet_ros_msgs
+catkin_make --pkg openpose_ros_srvs
+catkin_make --pkg robocup_msgs
+catkin_make --pkg convert_2d_to_3d
+catkin_make
 ```
 
 ## Installation: Nvidia CUDA
