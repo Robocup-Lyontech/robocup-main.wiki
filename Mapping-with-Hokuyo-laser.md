@@ -44,6 +44,7 @@ Ouvrir un quatrième terminal et lancer
 Cette commande permet de démarrer le noeud pose for nav (fixe la tête, fixe les distance de securité pour les  collisions au minimum, stoppe le "live mode")
 
 Ouvrir un cinquième terminal et lancer
+
     roslaunch pepper_description pepper_publisher.launch
 
 Cette commande permet de mettre à jour la description des différents frames (notamment pour le laser Hokuyo).  
