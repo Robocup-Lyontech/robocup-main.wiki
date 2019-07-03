@@ -1,6 +1,7 @@
 Scenarios are stored in the Google Drive of LyonTech, make sure you have access.
 
-![alt]()
+## Workflow 
+![workflow](https://github.com/Robocup-Lyontech/robocup-main/blob/master/create_scenario_workflow.svg)
 
 
 ## In LyonTech's Google Drive
