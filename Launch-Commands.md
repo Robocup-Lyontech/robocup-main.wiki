@@ -51,4 +51,4 @@ rosrun map_manager MapManager.py
 rosservice call /activate_InterestPointTF "isActivated: true"
 
 ## Dans un autre terminal :
-rviz -d pepper_ws/pepper.rviz
+rviz -d <ABS_PATH_TO_YOUR_WORKSPACE>/pepper.rviz
