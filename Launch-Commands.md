@@ -12,7 +12,7 @@ roslaunch pepper_bringup pepper_full.launch nao_ip:=<PEPPER_IP> roscore_ip:=loca
 ## 4 - Dans un autre terminal :
 cd <PATH_TO_SCENARIO_GENERATOR>
 ./generator.py
-roslaunch general_mng Receptionist_2019.launch nao_ip:=<PEPPER_IP> jsons_data_folder:=<ABS_PATH_TO_YOUR_WORKSPACE>/src/robocup-main/robocup_pepper-scenario_data_generator/jsons pictures_folder:=/home/xia0ben/pepper_ws/data/pictures
+roslaunch general_mng Receptionist_2019.launch nao_ip:=<PEPPER_IP> jsons_data_folder:=<ABS_PATH_TO_YOUR_WORKSPACE>/src/robocup-main/robocup_pepper-scenario_data_generator/jsons pictures_folder:=<ABS_PATH_TO_YOUR_WORKSPACE>/data/pictures
 
 ## 5 - Dans un autre terminal :
 rviz -d <CHEMIN VERS TON FICHIER RVIZ PEPPER>
@@ -38,7 +38,7 @@ roslaunch general_mng Garbage_2019.launch nao_ip:=<PEPPER_IP> jsons_data_folder:
 # POUR FAIRE LE MAPPING DES POINTS D'INTÉRÊT :
 
 ## Dans un terminal :
-cd pepper_ws/src/robocup-main/robocup_pepper-navigation_mng/pepper_nav_custom/maps/robocup-2019/
+cd <ABS_PATH_TO_YOUR_WORKSPACE>/src/robocup-main/robocup_pepper-navigation_mng/pepper_nav_custom/maps/robocup-2019/
 rosrun map_server map_server robocup_2019_2_mod1.yaml
 
 ## Dans un autre terminal :
