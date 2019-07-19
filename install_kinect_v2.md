@@ -15,7 +15,7 @@ cat /usr/local/cuda/version.txt
 Answer should be :
 > CUDA Version 8.0.61
 
-Then go to [the cuda 8.0 download page](https://developer.nvidia.com/cuda-80-ga2-download-archive), choose the folowed options and download the "Base Installer".
+Then go to [the cuda 8.0 download page](https://developer.nvidia.com/cuda-80-ga2-download-archive), choose the followed options and download the "Base Installer".
 
 ![Option for Cuda download](Images/download_cuda_sh.png)
 
@@ -159,4 +159,5 @@ Here is what you should see :
 For using the kinect 2 with ROS, you just have to follow this [tutorial](https://github.com/code-iai/iai_kinect2)
 
 If you have followed the previous point (install freenect2) you can start directly at "Install -> 4.Clone this repository..."
-Copy also the file named "**install_freenect2.sh**", we will need it later.
+
+Enjoy =)
