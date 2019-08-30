@@ -19,7 +19,7 @@ Then go to [the cuda 8.0 download page](https://developer.nvidia.com/cuda-80-ga2
 
 ![Option for Cuda download](Images/download_cuda_sh.png)
 
-You should have a file named : "**cuda_8.0.61_375.26_linux.run**" (~1.5G). Put it in the "~/" directory.
+You should have a file named : "**cuda_8.0.61_375.26_linux.run**" (about 1.5G). Put it in the "~/" directory.
 
 then follow this instructions :
 
