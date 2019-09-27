@@ -87,6 +87,11 @@ cd
 touch install_freenect2.sh
 nano install_freenect2.sh
 ```
+/!\ This is for Ubuntu 16.04. For 17.04 and newer, only replace the line for TurboJPEG by :
+
+```
+sudo apt-get install libturbojpeg0-dev
+```
 
 Copy/paste this code inside :
 
