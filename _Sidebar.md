@@ -8,4 +8,6 @@
 - [Experimentations on Pepper](https://github.com/Robocup-Lyontech/robocup-main/wiki/Experimentations-on-Pepper)
 - [Create a scenario](https://github.com/Robocup-Lyontech/robocup-main/wiki/Create-a-scenario)
 
+- [Repositories procedures](https://github.com/Robocup-Lyontech/robocup-main/wiki/Repositories_organisation)
+
 [Repositories List](https://github.com/Robocup-Lyontech/robocup-main/wiki/Repositories-list)
