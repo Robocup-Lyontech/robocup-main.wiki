@@ -11,3 +11,7 @@ Each repository should follow the organisation below:
 - dev_pepper branch is used to develop pepper specific features
 
 ![git procedure](./Images/procedure_GIT_repo_Robocup.jpg)
+
+## Add a common feature
+
+![git procedure](./Images/add_common_feature.jpg)
