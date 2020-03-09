@@ -35,3 +35,17 @@ Each repository should follow the organisation below:
 # Rules
 
 The Robocup@Home Rulebook is available [here as pdf](http://latex.aslushnikov.com/compile?git=git://github.com/RoboCupAtHome/RuleBook.git&target=Rulebook.tex) and [here as sources](https://github.com/RoboCupAtHome/RuleBook).
+
+# Internal tools
+
+- [Site internet Lyontech](https://robocup-lyontech.github.io/)
+- [Github Lyontech](https://github.com/Robocup-Lyontech)
+- Comptes google (pour Gdrive principalement) :
+  - robocup.lyontech
+  - robocup.lyontech.sav
+  - robocup2020.lyontech
+- Trello :
+  - [2018](https://trello.com/b/9eYmKdyK/robocup-lyontech-2018)
+  - [2019](https://trello.com/b/VtpZgUqv/robocup-lyontech-2019)
+  - [2020](https://trello.com/b/73X8zQld/robocup-lyontech-2020)
+- [Slack](https://app.slack.com/client/TJ246NXDY/CJFMF7MDL/directory) : Room lyontech
