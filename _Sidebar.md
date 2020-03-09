@@ -15,7 +15,7 @@
 - SSPL
   - [Exp. on Pepper](https://github.com/Robocup-Lyontech/robocup-main/wiki/Experimentations-on-Pepper) 
   - [Nav Setup (Mapping, Int. points)](https://github.com/Robocup-Lyontech/robocup-main/wiki/Mapping-with-Hokuyo-laser)
-  - [Launch Scenarios)](https://github.com/Robocup-Lyontech/robocup-main/wiki/Launch-Commands)
+  - [Launch Scenarios)](https://github.com/Robocup-Lyontech/robocup-main/wiki/Launch-Scenarios)
 
 
 
