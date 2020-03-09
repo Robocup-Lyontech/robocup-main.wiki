@@ -7,6 +7,13 @@ This wiki contains:
 
 Take a look at the right sidebar.
 
+# Update the wiki
+Clone the wiki repository
+```bash
+git clone https://github.com/Robocup-Lyontech/robocup-main.wiki.git
+```
+Add your doc and don't forget to add the path in ```_Sidebar.md```
+
 # Repositories organisation and procedures
 
 ## Repositories organisation
