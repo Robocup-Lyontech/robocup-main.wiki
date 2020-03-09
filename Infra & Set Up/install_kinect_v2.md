@@ -17,7 +17,7 @@ Answer should be :
 
 Then go to [the cuda 8.0 download page](https://developer.nvidia.com/cuda-80-ga2-download-archive), choose the followed options and download the "Base Installer".
 
-![Option for Cuda download](Images/download_cuda_sh.png)
+![Option for Cuda download](../Images/download_cuda_sh.png)
 
 You should have a file named : "**cuda_8.0.61_375.26_linux.run**" (about 1.5G). Put it in the "~/" directory.
 
@@ -157,7 +157,7 @@ sudo ./libfreenect2/build/bin/Protonect
 
 Here is what you should see :
 
-![Option for Cuda download](Images/test_result.png)
+![Option for Cuda download](../Images/test_result.png)
 
 ## Use the kinect with ROS
 
