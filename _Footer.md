@@ -1,3 +1,1 @@
-### Author
-
-Simon ERNST
+ 
