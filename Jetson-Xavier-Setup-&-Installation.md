@@ -172,6 +172,10 @@ catkin build
 sed -i 's/op::FaceExtractorNet/op::FaceExtractor/gI' src/robocup-main/ros-openpose/openpose_ros_node/src/openpose_ros_node.cpp 
 ```
 
+Everything should be up and running, bravo ! :1st_place_medal: 
+
+
+
 # Tips and tricks
 
 ## Max performance mode (MAXN mode)
