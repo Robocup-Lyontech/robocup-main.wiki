@@ -150,7 +150,7 @@ pip install scikit-learn
 ```
 
 To test the correct installation :
-`python -c "import skimage"
+`python -c "import skimage"`
 
 ## 5. Robocup main Build
 
@@ -167,7 +167,7 @@ catkin build robocup_msgs
 catkin build convert_2d_to_3d
 catkin build
 ```
-If you face any issue with FaceExtractorNet during the build :
+###### If you face any issue with FaceExtractorNet during the build :
 ```bash
 sed -i 's/op::FaceExtractorNet/op::FaceExtractor/gI' src/robocup-main/ros-openpose/openpose_ros_node/src/openpose_ros_node.cpp 
 ```
