@@ -4,6 +4,7 @@
   - [Installation](https://github.com/Robocup-Lyontech/robocup-main/wiki/Installation)
     - [CUDA Install.](https://github.com/Robocup-Lyontech/robocup-main/wiki/Cuda-Installation)
     - [Kinect 2](https://github.com/Robocup-Lyontech/robocup-main/wiki/install_kinect_v2)
+    - [Jetson Setup](https://github.com/Robocup-Lyontech/robocup-main/wiki/Jetson-Xavier-Setup-&-Installation)
   - [ROS dependencies](https://github.com/Robocup-Lyontech/robocup-main/wiki/ROS-Package-dependencies)
   - [Repositories List](https://github.com/Robocup-Lyontech/robocup-main/wiki/Repositories-list)
 
