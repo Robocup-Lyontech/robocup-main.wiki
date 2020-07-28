@@ -1,7 +1,7 @@
 # Content 
-* [Jetson Xavier first setup](https://github.com/Robocup-Lyontech/robocup-main/wiki/_new#jetson-xavier-first-setup)
-* [Installation of all packages and dependencies](https://github.com/Robocup-Lyontech/robocup-main/wiki/_new#installation-of-all-packages-and-dependencies)
-* [Tips and tricks for the Jetson Xavier use](https://github.com/Robocup-Lyontech/robocup-main/wiki/_new#tips-and-tricks)
+* [Jetson Xavier first setup](https://github.com/Robocup-Lyontech/robocup-main/wiki/Jetson-Xavier-Setup-&-Installation#jetson-xavier-first-setup)
+* [Installation of all packages and dependencies](https://github.com/Robocup-Lyontech/robocup-main/wiki/Jetson-Xavier-Setup-&-Installation#installation-of-all-packages-and-dependencies)
+* [Tips and tricks for the Jetson Xavier use](https://github.com/Robocup-Lyontech/robocup-main/wiki/Jetson-Xavier-Setup-&-Installation#tips-and-tricks)
 
 # Jetson Xavier first setup
 
