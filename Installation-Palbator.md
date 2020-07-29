@@ -38,6 +38,9 @@ Save and close the gedit file. Then, restart a new terminal.
 # Test Openpose
 To test if Openpose is successfully installed, run the commands [here](https://github.com/Robocup-Lyontech/robocup-main/wiki/Jetson-Xavier-Setup-&-Installation#24-quick-test). If there are issues with Openpose, please refer to [Openpose installation](https://github.com/Robocup-Lyontech/robocup-main/wiki/Installation-Palbator#installation-openpose).
 
+# Install the Kinect drivers
+Please follow the following [tutorial](https://github.com/Robocup-Lyontech/robocup-main/wiki/install_kinect_v2) to install the kinect drivers.
+
 # Download code repositories
 
 Make sure that you have obtained access (contact Jacques) to the three following private repos:
