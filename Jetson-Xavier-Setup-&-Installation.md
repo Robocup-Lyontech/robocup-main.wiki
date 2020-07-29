@@ -87,7 +87,10 @@ pip install --upgrade pip
 ```
 
 ### 4.2 NodeJS installation
-Please follow the instructions from [palbator_hri_js](https://github.com/Robocup-Lyontech/robocup_palbator-hri_js#install-dependencies)
+```bash
+curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
 
 ### 4.3 Mimic installation
 Please follow the instructions from [Palbator_devs](https://github.com/Robocup-Lyontech/Palbator_devs/blob/master/doc/installation.md)
