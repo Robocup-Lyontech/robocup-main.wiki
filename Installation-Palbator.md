@@ -41,6 +41,10 @@ To test if Openpose is successfully installed, run the commands [here](https://g
 # Install the Kinect drivers
 Please follow the following [tutorial](https://github.com/Robocup-Lyontech/robocup-main/wiki/install_kinect_v2) to install the kinect drivers.
 
+# Install the Xtion drivers
+```bash
+sudo apt install -y ros-kinetic-openni2-launch
+```
 # Download code repositories
 
 Make sure that you have obtained access (contact Jacques) to the three following private repos:
