@@ -65,7 +65,6 @@ cd models && sh getModels.sh && cd ..
 mkdir build && cd build && cmake ..
 make -j8 
 sudo make -j8 install
-echo "export OPENPOSE_HOME=$HOME/openpose" >> ~/.bashrc
 ```
 ### 2.4 Quick test
 ```bash
