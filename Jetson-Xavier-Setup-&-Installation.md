@@ -30,6 +30,7 @@ You can check it by typing ` apt-cache show nvidia-jetpack | grep Version` in a 
 echo "export LIBRARY_PATH=/usr/local/cuda-10.0/lib64:$LIBRARY_PATH" >> ~/.bashrc
 echo "export OPENPOSE_HOME=$HOME/openpose" >> ~/.bashrc
 sudo ln -s /usr/include/opencv4/ /usr/include/opencv
+source ~/.bashrc
 ```
 ## 2. Openpose Installation
 
