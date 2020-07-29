@@ -8,6 +8,7 @@ All the work done on Palbator can be found on this Youtube [Playlist](https://ww
 ### Simulation
 
 <div align="center">
+      <p Simulation></p>
       <a href="https://www.youtube.com/watch?v=GhoL_x2BohU">
      <img 
       src="https://img.youtube.com/vi/GhoL_x2BohU/0.jpg" 
@@ -20,6 +21,7 @@ All the work done on Palbator can be found on this Youtube [Playlist](https://ww
 ### Real
 
 <div align="center">
+      <p Real></p>
       <a href="https://www.youtube.com/watch?v=UZrx9Y4Arvo">
      <img 
       src="https://img.youtube.com/vi/UZrx9Y4Arvo/0.jpg" 
@@ -31,6 +33,7 @@ All the work done on Palbator can be found on this Youtube [Playlist](https://ww
 ## Palbator Clean-up
 
 <div align="center">
+      <p Simulation></p>
       <a href="https://www.youtube.com/watch?v=0L_Etx2hG14">
      <img 
       src="https://img.youtube.com/vi/0L_Etx2hG14/0.jpg" 
