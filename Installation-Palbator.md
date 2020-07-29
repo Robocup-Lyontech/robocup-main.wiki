@@ -1,4 +1,4 @@
-#Update apt
+# Update apt
 ```bash
 sudo apt-get update && sudo apt-get upgrade
 ```
