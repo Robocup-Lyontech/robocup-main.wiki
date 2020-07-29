@@ -156,7 +156,7 @@ pip install .
 pip install scikit-learn
 ```
 
-To test the correct installation :
+To test the correct installation, in a new terminal, type:
 `python -c "import skimage"`
 
 ## 5. Robocup main Build
