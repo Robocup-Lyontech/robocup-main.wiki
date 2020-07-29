@@ -22,4 +22,5 @@
 
 
 - OPL
+  - [Running scenarios on Palbator](https://github.com/Robocup-Lyontech/robocup-main/wiki/Running-Scenarios-Palbator)
   - [Scenarios results](https://github.com/Robocup-Lyontech/robocup-main/wiki/Results-and-further-improvements)
