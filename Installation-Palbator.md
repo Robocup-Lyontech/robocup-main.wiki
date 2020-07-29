@@ -41,6 +41,18 @@ To test if Openpose is successfully installed, run the commands [here](https://g
 # Install the Kinect drivers
 Please follow the following [tutorial](https://github.com/Robocup-Lyontech/robocup-main/wiki/install_kinect_v2) to install the kinect drivers.
 
+If you have issues like that :
+```bash
+[ERROR] [1596023404.445000234]: [Kinect2Bridge::initDevice] no Kinect2 devices found!
+[ERROR] [1596023404.445409299]: [Kinect2Bridge::start] Initialization failed!
+[FATAL] [1596023404.533454215]: Failed to load nodelet '/kinect2_bridge` of type `kinect2_bridge/kinect2_bridge_nodelet` to manager `kinect2'
+```
+Go to your libfreenect2/build directory (where you installed the libfreenect2 earlier) and execute the following command :
+```bash
+sudo cp ../platform/linux/udev/90-kinect2.rules /etc/udev/rules.d/
+```
+
+
 # Install the Xtion drivers
 ```bash
 sudo apt install -y ros-kinetic-openni2-launch
@@ -80,6 +92,29 @@ Please follow the installation instructions [here](https://github.com/Robocup-Ly
 
 # Installation Bbox_3D
 Please follow the installation instructions [here](https://github.com/Robocup-Lyontech/bbox_3D/blob/master/README.md#dependencies).
+
+# Installation dependencies for People Management
+```bash
+sudo pip install dlib==19.19.0
+sudo pip install face-recognition==1.3.0
+sudo pip install scikit-image webcolors
+sudo apt-get install libopencv-dev
+```
+If you have trouble with Openpose :
+in your ``` ~/.bashrc ``` : 
+```bash
+export LD_LIBRARY_PATH=/usr/local/cuda/lib64:$LD_LIBRARY_PATH
+export PATH=/usr/local/cuda/bin:$PATH
+```
+Then go to ```/home/astro/openpose``` and :
+```bash
+sudo mkdir build && cd build
+sudo cmake ..
+sudo cmake -j4
+```
+
+
+**Now, you can run the [differents scenarios](https://github.com/Robocup-Lyontech/robocup-main/wiki/Running-Scenarios-Palbator) on the Palbator.**
 
 # Installation Palbator Simulation
 If you are working with a simulated Palbator, please follow the instructions [here](https://github.com/Robocup-Lyontech/Palbator_simulation/blob/master/README.md#installation).
@@ -174,7 +209,7 @@ roslaunch navigation_manager navigation_mng_overall.launch nao_ip:=192.168.0.2
 
 roslaunch navigation_manager navigation_mng_overall.launch nao_ip:=192.168.42.200
 
-# scan_topic:=/pepper_robot/naoqi_driver/laser front_sonar:=/pepper_robot/naoqi_driver/sonar/front pcl_topic:=/pepper_robot/naoqi_driver/camera/depth/image_raw odom_topic:=/pepper_robot/naoqi_driver/odom
+# scan_topic:=/pepper_robot/naoqi_driver/sudo apt-get install libopencv-devlaser front_sonar:=/pepper_robot/naoqi_driver/sonar/front pcl_topic:=/pepper_robot/naoqi_driver/camera/depth/image_raw odom_topic:=/pepper_robot/naoqi_driver/odom
 ```
 
 # Note : si tu copies tous les fichiers directement via clef USB, ...
