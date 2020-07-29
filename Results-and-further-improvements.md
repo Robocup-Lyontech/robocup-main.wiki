@@ -1,6 +1,6 @@
 # Results on Palbator
 
-```html
+
 <div align="center">
       <a href="https://www.youtube.com/watch?v=StTqXEQ2l-Y">
      <img 
@@ -9,7 +9,7 @@
       style="width:100%;">
       </a>
     </div>
-```
+
 
 
 
