@@ -153,7 +153,7 @@ git clone https://github.com/scikit-image/scikit-image -b v0.13.x
 cd scikit-image
 pip install -r requirements.txt
 pip install .
-pip install scikit-learn
+pip install scikit-learn shapely
 ```
 
 To test the correct installation, in a new terminal, type:
