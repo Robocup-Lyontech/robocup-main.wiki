@@ -15,7 +15,7 @@ All the work done on Palbator can be found on this Youtube [Playlist](https://ww
       style="width:100%;">
       </a>
     </div>
-https://www.youtube.com/watch?v=UZrx9Y4Arvo
+
 
 ### Real
 
