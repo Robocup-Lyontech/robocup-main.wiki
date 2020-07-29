@@ -50,7 +50,7 @@ Then you can simply execute the following commands:
 
 ```bash
 # Assuming that you are in the ~/robocup_2020_ws/src directory:
-git clone --recursive https://github.com/Robocup-Lyontech/robocup-main.git
+git clone --recursive https://github.com/Robocup-Lyontech/robocup-main.git -b dev_palbator
 cd ..
 ```
 To avoid compilation issues for openpose, please follow the instruction [here](https://github.com/Robocup-Lyontech/robocup-main/wiki/Jetson-Xavier-Setup-&-Installation#if-you-face-any-issue-with-faceextractornet-during-the-build-).
