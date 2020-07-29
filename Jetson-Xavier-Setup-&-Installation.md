@@ -116,6 +116,9 @@ make -j8
 sudo make install
 sudo cp ../platform/linux/udev/90-kinect2.rules /etc/udev/rules.d/
 ```
+If an issue pops out regarding */usr/bin/ld: cannot find -lcudart_static*, 
+Do `export LDFLAGS=-L/usr/local/cuda-10.0/lib64` and restart at the cmake step :wink:
+
 For some weird reasons on OpenGL, it's not possible to test it directly. But the final test of the Kinect setup will be done after the ROS package installation
 
 #### 4.4.2 Kinect ROS
