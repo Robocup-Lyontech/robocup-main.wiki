@@ -55,6 +55,7 @@ cd ..
 ```
 To avoid compilation issues for openpose, please follow the instruction [here](https://github.com/Robocup-Lyontech/robocup-main/wiki/Jetson-Xavier-Setup-&-Installation#if-you-face-any-issue-with-faceextractornet-during-the-build-).
 ```bash
+sudo apt-get install ros-kinetic-openslam-gmapping
 catkin build openpose_ros_msgs
 catkin build darknet_ros_msgs
 catkin build openpose_ros_srvs
