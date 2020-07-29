@@ -53,7 +53,7 @@ The output must be cmake 3.12.2
 
 In a terminal, type:
 ```bash
-sudo apt-get install libboost-dev libboost-all-dev libgflags-dev libgoogle-glog-dev liblmdb-dev libatlas-base-dev liblmdb-dev libblas-dev libatlas-base-dev libprotobuf-dev libleveldb-dev libsnappy-dev libhdf5-serial-dev protobuf-compiler python-catkin-tools gfortran python-pip
+sudo apt-get install -y libboost-dev libboost-all-dev libgflags-dev libgoogle-glog-dev liblmdb-dev libatlas-base-dev liblmdb-dev libblas-dev libatlas-base-dev libprotobuf-dev libleveldb-dev libsnappy-dev libhdf5-serial-dev protobuf-compiler gfortran python-pip
 ```
 
 ### 2.3 Openpose installation
@@ -81,7 +81,7 @@ Please follow the ROS tutorial for installing ROS Melodic [here](http://wiki.ros
 
 ### 4.1 Dependencies installation
 ```bash
-sudo apt install -y ros-melodic-driver-base ros-melodic-openslam-gmapping ros-melodic-costmap-2d ros-melodic-people-msgs ros-melodic-move-base ros-melodic-backward-ros ros-melodic-four-wheel-steering-msgs ros-melodic-object-recognition-msgs ros-melodic-urdf-geometry-parser ros-melodic-rospy-message-converter ros-melodic-move-base-msgs ros-melodic-octomap ros-melodic-octomap-msgs ros-melodic-camera-info-manager ros-melodic-camera-info-manager-py ros-melodic-ros-numpy libboost-python-dev libboost-filesystem-dev libboost-system-dev libboost-thread-dev python-setuptools python-gobject python-gtk2 graphviz doxygen python-sphinx ros-melodic-navigation ros-melodic-map-server ros-melodic-amcl 
+sudo apt install -y ros-melodic-driver-base ros-melodic-openslam-gmapping ros-melodic-costmap-2d ros-melodic-people-msgs ros-melodic-move-base ros-melodic-backward-ros ros-melodic-four-wheel-steering-msgs ros-melodic-object-recognition-msgs ros-melodic-urdf-geometry-parser ros-melodic-rospy-message-converter ros-melodic-move-base-msgs ros-melodic-octomap ros-melodic-octomap-msgs ros-melodic-camera-info-manager ros-melodic-camera-info-manager-py ros-melodic-ros-numpy libboost-python-dev libboost-filesystem-dev libboost-system-dev libboost-thread-dev python-setuptools python-gobject python-gtk2 graphviz doxygen python-sphinx ros-melodic-navigation ros-melodic-map-server ros-melodic-amcl python-catkin-tools
 ```
 ```bash
 pip install --upgrade pip
