@@ -31,7 +31,7 @@ sudo gedit ~/.bashrc
 Add those two lines at the end of the file:
 ```bash
 source /opt/ros/kinetic/setup.bash
-export OPENPOSE_HOME=~/home/astro/openpose
+export OPENPOSE_HOME=/home/astro/openpose
 ```
 Save and close the gedit file. Then, restart a new terminal.
 
