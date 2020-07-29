@@ -181,6 +181,13 @@ sed -i 's/op::FaceExtractorNet/op::FaceExtractor/gI' src/robocup-main/ros-openpo
 
 Everything should be up and running, bravo ! :1st_place_medal: 
 
+### 5.1 Adding Darknet weights for YCB objects
+
+```bash
+cd ~/robocup_main_ws/src/robocup-main/darknet_ros/darknet_ros/yolo_network_config/weights
+wget --load-cookies /tmp/cookies.txt "https://docs.google.com/uc?export=download&confirm=$(wget --quiet --save-cookies /tmp/cookies.txt --keep-session-cookies --no-check-certificate 'https://docs.google.com/uc?export=download&id=1Yroih50UpGGcPPjbN8Cd14L7mLuVW8_o' -O- | sed -rn 's/.*confirm=([0-9A-Za-z_]+).*/\1\n/p')&id=1Yroih50UpGGcPPjbN8Cd14L7mLuVW8_o" -O yolov3-ycb.weights && rm -rf /tmp/cookies.txt
+```
+
 
 
 # Tips and tricks
