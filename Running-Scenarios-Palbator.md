@@ -7,7 +7,9 @@ To run correctly the scenario, please follow the following instructions :
 
 To use the kinect2 image topic, go in the ```/robocup-main/ros_people_mng/people_mng/ros_people_mng_node/launch/people_mng.launch``` file and modify the argument ```camera_topic_manager``` into ```/kinect2/hd/image_color```.
 
-PROCEDURE ITP + MODIF GM JSON
+To modify interests points, run the Map Manager : ```rosrun map_manager MapManager.py```, move the robot **with the joystick controller NOT WITH A 2D NAV GOAL FROM RVIZ** and call the service to save the position of the robot : ``` rosservice call /save_BaseLinkInterestPoint "label: 'point_name'"```
+**Please respect the following naming standard : "place_XXX" for example place_livingRoom**
++ MODIF GM JSON
 
 Each command below must be executed in a separate terminal :
 - start the React app : ``` cd src/robocup-main/robocup_palbator-hri_js && npm start ```. You should see the application starting in a web browser and displaying a welcome page.
