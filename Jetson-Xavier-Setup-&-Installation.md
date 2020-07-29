@@ -84,6 +84,7 @@ sudo apt install -y ros-melodic-driver-base ros-melodic-openslam-gmapping ros-me
 ```
 ```bash
 pip install --upgrade pip
+pip install face_recognition
 ```
 
 ### 4.2 NodeJS installation
