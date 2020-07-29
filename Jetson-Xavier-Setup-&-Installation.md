@@ -80,7 +80,7 @@ Please follow the ROS tutorial for installing ROS Melodic [here](http://wiki.ros
 
 ### 4.1 Dependencies installation
 ```bash
-sudo apt install -y ros-melodic-driver-base ros-melodic-openslam-gmapping ros-melodic-costmap-2d ros-melodic-people-msgs ros-melodic-move-base ros-melodic-backward-ros ros-melodic-four-wheel-steering-msgs ros-melodic-object-recognition-msgs ros-melodic-urdf-geometry-parser ros-melodic-rospy-message-converter ros-melodic-move-base-msgs ros-melodic-octomap ros-melodic-octomap-msgs ros-melodic-camera-info-manager ros-melodic-camera-info-manager-py ros-melodic-ros-numpy libboost-python-dev libboost-filesystem-dev libboost-system-dev libboost-thread-dev python-setuptools python-gobject python-gtk2 graphviz doxygen python-sphinx ros-melodic-navigation ros-melodic-map-server ros-melodic-amcl python-catkin-tools
+sudo apt install -y ros-melodic-driver-base ros-melodic-openslam-gmapping ros-melodic-costmap-2d ros-melodic-people-msgs ros-melodic-move-base ros-melodic-backward-ros ros-melodic-four-wheel-steering-msgs ros-melodic-object-recognition-msgs ros-melodic-urdf-geometry-parser ros-melodic-rospy-message-converter ros-melodic-move-base-msgs ros-melodic-octomap ros-melodic-octomap-msgs ros-melodic-camera-info-manager ros-melodic-camera-info-manager-py ros-melodic-ros-numpy libboost-python-dev libboost-filesystem-dev libboost-system-dev libboost-thread-dev python-setuptools python-gobject python-gtk2 graphviz doxygen python-sphinx ros-melodic-navigation ros-melodic-map-server ros-melodic-amcl python-catkin-tools python-rosdep
 ```
 ```bash
 pip install --upgrade pip
