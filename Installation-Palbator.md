@@ -35,8 +35,8 @@ export OPENPOSE_HOME=~/home/astro/openpose
 ```
 Save and close the gedit file. Then, restart a new terminal.
 
-# Build Openpose
-
+# Test Openpose
+To test if Openpose is successfully installed, run the commands [here](https://github.com/Robocup-Lyontech/robocup-main/wiki/Jetson-Xavier-Setup-&-Installation#24-quick-test). If there are issues with Openpose, please refer to [Openpose installation](https://github.com/Robocup-Lyontech/robocup-main/wiki/Installation-Palbator#installation-openpose).
 
 # Download code repositories
 
